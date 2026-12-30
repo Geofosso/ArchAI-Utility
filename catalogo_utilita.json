@@ -15,7 +15,7 @@
       "url": "https://youtu.be/l0Hf33AjlVM"
     }
   ],
-  "shop_url": "https://ko-fi.com/bresciagenealogia/shop",
+    "shop_url": "https://ko-fi.com/bresciagenealogia/shop",
   "prodotti_kofi": [
     {
       "nome": "Origine delle Famiglie e dei Cognomi Bresciani, volume 1",
@@ -41,6 +41,11 @@
       "nome": "Estimo di Brescia 1517",
       "url": "https://ko-fi.com/s/d321c019dc",
       "immagine_url": "https://storage.ko-fi.com/cdn/useruploads/display/31c36854-9a3f-4353-a971-25887ae9e22e_1517a.png"  
+    },
+    {
+      "nome": "Ruoli del Distretto Militare di Rovato 1786",
+      "url": "https://ko-fi.com/s/bdf0d67256",
+      "immagine_url": "https://storage.ko-fi.com/cdn/useruploads/display/403b9eac-2376-4922-aef9-f33ffb98867c_ruolocerniderovato1786.png"  
     },
     {
       "nome": "Rappresentanti locali apparsi nei Capitoli di sottomissione allo Sforza 1452-1454",
